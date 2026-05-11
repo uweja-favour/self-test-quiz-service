@@ -9,6 +9,7 @@ import com.xapps.model.QuizId
 import com.xapps.platform.core.compression.ObjectCompressionService
 import com.xapps.selftest.application.generation.FileProcessor
 import com.xapps.selftest.application.port.out.QuestionGenerationRequestPublisher
+import org.slf4j.LoggerFactory
 import org.springframework.kafka.core.KafkaTemplate
 import org.springframework.stereotype.Component
 
@@ -18,6 +19,8 @@ class KafkaQuestionGenerationRequestPublisher(
     private val compressionService: ObjectCompressionService,
     private val fileProcessor: FileProcessor
 ) : QuestionGenerationRequestPublisher {
+
+    private val log = LoggerFactory.getLogger(javaClass)
 
     override suspend fun requestQuestionGeneration(
         userId: String,
@@ -42,6 +45,7 @@ class KafkaQuestionGenerationRequestPublisher(
             event
         )
 
+        log.info("Sending kafka questions requested event now...")
         kafkaTemplate.send(
             KafkaTopics.Questions.REQUESTED,
             jobId.value,
