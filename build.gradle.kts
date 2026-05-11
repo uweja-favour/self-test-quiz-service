@@ -2,13 +2,13 @@ import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 
 plugins {
     // --- Kotlin ---
-    kotlin("jvm")
-    kotlin("plugin.serialization")
-    kotlin("plugin.spring")
-    kotlin("plugin.jpa")
+        kotlin("jvm") version "2.3.0"
+    	kotlin("plugin.serialization") version "2.3.0"
+    	kotlin("plugin.spring") version "2.3.0"
+    	kotlin("plugin.jpa") version "2.3.0"
 
-    id("org.springframework.boot")
-    id("io.spring.dependency-management")
+    	id("org.springframework.boot") version "3.5.9"
+    	id("io.spring.dependency-management") version "1.1.7"
 }
 
 group = "com.xapps"
