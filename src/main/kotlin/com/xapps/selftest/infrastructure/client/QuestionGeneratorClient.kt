@@ -2,8 +2,8 @@ package com.xapps.selftest.infrastructure.client
 
 import com.xapps.dto.FetchJobRequest
 import com.xapps.dto.job.JobDTO
-import com.xapps.questions.contracts.question_generation.JobId
 import com.xapps.dto.CreateSelfTestQuizRequest
+import com.xapps.question_generation.JobId
 import com.xapps.selftest.infrastructure.client.http_client.HttpClientFactory
 import io.ktor.client.call.body
 import io.ktor.client.request.post

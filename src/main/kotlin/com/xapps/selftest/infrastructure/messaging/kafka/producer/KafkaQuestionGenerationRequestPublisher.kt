@@ -3,10 +3,10 @@ package com.xapps.selftest.infrastructure.messaging.kafka.producer
 import com.xapps.messaging.kafka.KafkaTopics
 import com.xapps.messaging.kafka.events.QuestionsRequestedEvent
 import com.xapps.model.QuizType
-import com.xapps.questions.contracts.question_generation.JobId
 import com.xapps.dto.CreateSelfTestQuizRequest
 import com.xapps.model.QuizId
 import com.xapps.platform.core.compression.ObjectCompressionService
+import com.xapps.question_generation.JobId
 import com.xapps.selftest.application.generation.FileProcessor
 import com.xapps.selftest.application.port.out.QuestionGenerationRequestPublisher
 import org.slf4j.LoggerFactory

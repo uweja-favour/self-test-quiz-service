@@ -2,7 +2,7 @@ package com.xapps.selftest.service.sse
 
 import com.xapps.dto.SseJobUpdateDto
 import com.xapps.dto.job.isFinal
-import com.xapps.questions.contracts.question_generation.JobId
+import com.xapps.question_generation.JobId
 import kotlinx.atomicfu.atomic
 import kotlinx.atomicfu.update
 import kotlinx.coroutines.channels.ProducerScope

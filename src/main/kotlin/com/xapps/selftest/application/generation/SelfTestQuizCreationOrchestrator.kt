@@ -6,7 +6,7 @@ import com.xapps.dto.job.JobStatus
 import com.xapps.dto.job.JobTask
 import com.xapps.model.TaskDraftStatus
 import com.xapps.platform.core.string.generateUniqueId
-import com.xapps.questions.contracts.question_generation.JobId
+import com.xapps.question_generation.JobId
 import com.xapps.selftest.application.port.out.QuestionGenerationRequestPublisher
 import com.xapps.selftest.domain.model.SelfTestQuizDraft
 import com.xapps.selftest.domain.repository.SelfTestQuizDraftRepository

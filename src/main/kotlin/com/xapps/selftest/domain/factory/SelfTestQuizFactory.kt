@@ -2,7 +2,7 @@ package com.xapps.selftest.domain.factory
 
 import com.xapps.dto.mappers.toQuestion
 import com.xapps.model.QuizId
-import com.xapps.questions.contracts.self_test_generation.dto.QuestionDTO
+import com.xapps.question_generation.dto.QuestionDTO
 import com.xapps.selftest.domain.model.SelfTestQuiz
 import com.xapps.time.types.KotlinInstant
 import org.springframework.stereotype.Component

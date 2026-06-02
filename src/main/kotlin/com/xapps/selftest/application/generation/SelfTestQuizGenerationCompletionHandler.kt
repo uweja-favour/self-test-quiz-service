@@ -3,7 +3,7 @@ package com.xapps.selftest.application.generation
 import com.xapps.model.DeliveryStatus
 import com.xapps.model.QuizId
 import com.xapps.model.TaskDraftStatus
-import com.xapps.questions.contracts.self_test_generation.dto.QuestionDTO
+import com.xapps.question_generation.dto.QuestionDTO
 import com.xapps.selftest.application.useronline.policy.DeliverPendingSelfTestQuizPolicy
 import com.xapps.selftest.domain.factory.PendingSelfTestQuizFactory
 import com.xapps.selftest.domain.factory.SelfTestQuizFactory
